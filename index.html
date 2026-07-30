@@ -1,0 +1,1343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clean Skincare Serums & Moisturizers - Singapore | Online Skincare Brand</title>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-primary: #fafaf8;
+      --bg-secondary: #ffffff;
+      --text-primary: #1a1a1a;
+      --text-secondary: #666666;
+      --accent-primary: #2d5f4f;
+      --accent-secondary: #e8d5c4;
+      --border-color: #e5e5e0;
+      --shadow-sm: 0 2px 8px rgba(0,0,0,0.08);
+      --shadow-md: 0 4px 16px rgba(0,0,0,0.12);
+      --spacing-xs: 8px;
+      --spacing-sm: 16px;
+      --spacing-md: 24px;
+      --spacing-lg: 40px;
+      --spacing-xl: 64px;
+      --radius-sm: 6px;
+      --radius-md: 12px;
+      --radius-lg: 16px;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Outfit', sans-serif;
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin-inline: auto;
+      padding-inline: 24px;
+      box-sizing: border-box;
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        padding-inline: 16px;
+      }
+    }
+
+    /* Header and Navigation */
+    header {
+      background: var(--bg-secondary);
+      border-bottom: 1px solid var(--border-color);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: var(--spacing-md) 0;
+    }
+
+    .brand {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--accent-primary);
+      text-decoration: none;
+      letter-spacing: 0.5px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: var(--spacing-lg);
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: var(--text-secondary);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--accent-primary);
+    }
+
+    .cta-nav {
+      background: var(--accent-primary);
+      color: white;
+      padding: 10px 20px;
+      border-radius: var(--radius-md);
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 600;
+      transition: background 0.3s ease, transform 0.2s ease;
+      cursor: pointer;
+      border: none;
+    }
+
+    .cta-nav:hover {
+      background: #24453f;
+      transform: translateY(-2px);
+    }
+
+    .nav-toggle {
+      display: none;
+      background: none;
+      border: none;
+      font-size: 24px;
+      cursor: pointer;
+      color: var(--text-primary);
+    }
+
+    @media (max-width: 768px) {
+      .nav-links {
+        display: none;
+      }
+      .nav-toggle {
+        display: block;
+      }
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(135deg, #fafaf8 0%, #f5f1ec 100%);
+      padding: var(--spacing-xl) 0;
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .hero-content {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      gap: var(--spacing-xl);
+      align-items: center;
+    }
+
+    .hero-text h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 48px;
+      line-height: 1.2;
+      color: var(--text-primary);
+      margin-bottom: var(--spacing-md);
+      font-weight: 700;
+    }
+
+    .hero-text p {
+      font-size: 16px;
+      color: var(--text-secondary);
+      margin-bottom: var(--spacing-lg);
+      line-height: 1.7;
+    }
+
+    .hero-buttons {
+      display: flex;
+      gap: var(--spacing-md);
+      flex-wrap: wrap;
+    }
+
+    .btn-primary {
+      background: var(--accent-primary);
+      color: white;
+      padding: 14px 32px;
+      border: none;
+      border-radius: var(--radius-md);
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+      transition: background 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+      text-align: center;
+    }
+
+    .btn-primary:hover {
+      background: #24453f;
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .btn-secondary {
+      background: transparent;
+      color: var(--accent-primary);
+      padding: 14px 32px;
+      border: 2px solid var(--accent-primary);
+      border-radius: var(--radius-md);
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+      transition: all 0.3s ease;
+    }
+
+    .btn-secondary:hover {
+      background: var(--accent-primary);
+      color: white;
+    }
+
+    .hero-visual {
+      background: linear-gradient(135deg, #2d5f4f 0%, #1f3f32 100%);
+      border-radius: var(--radius-lg);
+      height: 400px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 48px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-visual::before {
+      content: '';
+      position: absolute;
+      width: 200px;
+      height: 200px;
+      background: rgba(255,255,255,0.1);
+      border-radius: 50%;
+      top: -50px;
+      right: -50px;
+    }
+
+    .hero-visual::after {
+      content: '';
+      position: absolute;
+      width: 150px;
+      height: 150px;
+      background: rgba(232,213,196,0.15);
+      border-radius: 50%;
+      bottom: -40px;
+      left: -40px;
+    }
+
+    .visual-icon {
+      position: relative;
+      z-index: 1;
+    }
+
+    @media (max-width: 768px) {
+      .hero {
+        padding: var(--spacing-lg) 0;
+      }
+      .hero-content {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-lg);
+      }
+      .hero-text h1 {
+        font-size: 36px;
+      }
+      .hero-visual {
+        height: 300px;
+      }
+      .hero-buttons {
+        flex-direction: column;
+      }
+      .btn-primary, .btn-secondary {
+        width: 100%;
+      }
+    }
+
+    /* Products Section */
+    .products {
+      padding: var(--spacing-xl) 0;
+      background: var(--bg-secondary);
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: var(--spacing-xl);
+    }
+
+    .section-header h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 40px;
+      color: var(--text-primary);
+      margin-bottom: var(--spacing-md);
+    }
+
+    .section-header p {
+      font-size: 16px;
+      color: var(--text-secondary);
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: var(--spacing-lg);
+      margin-bottom: var(--spacing-xl);
+    }
+
+    .product-card {
+      background: var(--bg-primary);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 1px solid var(--border-color);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .product-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .product-image {
+      background: linear-gradient(135deg, #e8d5c4 0%, #d4c5b9 100%);
+      height: 240px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 64px;
+      width: 100%;
+      object-fit: cover;
+      object-position: center;
+    }
+
+    .product-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+    }
+
+    .product-info {
+      padding: var(--spacing-md);
+      flex-grow: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .product-name {
+      font-size: 18px;
+      font-weight: 600;
+      color: var(--text-primary);
+      margin-bottom: var(--spacing-sm);
+    }
+
+    .product-category {
+      font-size: 12px;
+      color: var(--accent-primary);
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: var(--spacing-sm);
+    }
+
+    .product-description {
+      font-size: 14px;
+      color: var(--text-secondary);
+      line-height: 1.6;
+      margin-bottom: var(--spacing-md);
+      flex-grow: 1;
+    }
+
+    .ingredient-badge {
+      display: inline-block;
+      background: var(--accent-secondary);
+      color: var(--accent-primary);
+      padding: 6px 12px;
+      border-radius: var(--radius-sm);
+      font-size: 12px;
+      font-weight: 600;
+      margin-right: var(--spacing-sm);
+      margin-bottom: var(--spacing-sm);
+    }
+
+    /* Trust Section */
+    .trust {
+      padding: var(--spacing-xl) 0;
+      background: linear-gradient(135deg, #f5f1ec 0%, #fafaf8 100%);
+    }
+
+    .trust-content {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: var(--spacing-xl);
+      align-items: center;
+    }
+
+    .trust-visual {
+      background: linear-gradient(135deg, #e8d5c4 0%, #d4c5b9 100%);
+      border-radius: var(--radius-lg);
+      height: 380px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 80px;
+    }
+
+    .trust-text h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 36px;
+      color: var(--text-primary);
+      margin-bottom: var(--spacing-md);
+    }
+
+    .trust-point {
+      display: flex;
+      gap: var(--spacing-md);
+      margin-bottom: var(--spacing-lg);
+    }
+
+    .trust-icon {
+      font-size: 24px;
+      min-width: 24px;
+      color: var(--accent-primary);
+    }
+
+    .trust-point-text h3 {
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--text-primary);
+      margin-bottom: var(--spacing-sm);
+    }
+
+    .trust-point-text p {
+      font-size: 14px;
+      color: var(--text-secondary);
+      line-height: 1.6;
+    }
+
+    @media (max-width: 768px) {
+      .trust-content {
+        grid-template-columns: 1fr;
+      }
+      .trust-visual {
+        height: 300px;
+      }
+    }
+
+    /* Testimonials Section */
+    .testimonials {
+      padding: var(--spacing-xl) 0;
+      background: var(--bg-secondary);
+    }
+
+    .testimonial-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: var(--spacing-lg);
+    }
+
+    .testimonial-card {
+      background: var(--bg-primary);
+      border-radius: var(--radius-lg);
+      padding: var(--spacing-lg);
+      border: 1px solid var(--border-color);
+      transition: transform 0.3s ease;
+    }
+
+    .testimonial-card:hover {
+      transform: translateY(-3px);
+    }
+
+    .testimonial-rating {
+      color: #c9a876;
+      font-size: 14px;
+      margin-bottom: var(--spacing-sm);
+      letter-spacing: 1px;
+    }
+
+    .testimonial-text {
+      font-size: 14px;
+      color: var(--text-secondary);
+      line-height: 1.7;
+      margin-bottom: var(--spacing-md);
+      font-style: italic;
+    }
+
+    .testimonial-author {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    .testimonial-role {
+      font-size: 12px;
+      color: var(--text-secondary);
+      margin-top: 4px;
+    }
+
+    /* Interest Section */
+    .interest {
+      padding: var(--spacing-xl) 0;
+      background: linear-gradient(135deg, #2d5f4f 0%, #1f3f32 100%);
+    }
+
+    .interest-container {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: var(--spacing-xl);
+    }
+
+    .interest-header h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 36px;
+      color: white;
+      margin-bottom: var(--spacing-md);
+    }
+
+    .interest-header p {
+      font-size: 16px;
+      color: rgba(255,255,255,0.9);
+      line-height: 1.7;
+      margin-bottom: var(--spacing-lg);
+    }
+
+    .form-wrapper {
+      background: white;
+      padding: var(--spacing-lg);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-md);
+    }
+
+    .form-group {
+      margin-bottom: var(--spacing-md);
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--text-primary);
+      margin-bottom: 6px;
+    }
+
+    .form-group input {
+      width: 100%;
+      padding: 12px 14px;
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      font-size: 14px;
+      font-family: 'Outfit', sans-serif;
+      transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .form-group input:focus {
+      outline: none;
+      border-color: var(--accent-primary);
+      box-shadow: 0 0 0 3px rgba(45, 95, 79, 0.1);
+    }
+
+    .form-group input::placeholder {
+      color: #999;
+    }
+
+    .form-submit {
+      width: 100%;
+      background: var(--accent-primary);
+      color: white;
+      padding: 12px 16px;
+      border: none;
+      border-radius: var(--radius-md);
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.3s ease, transform 0.2s ease;
+    }
+
+    .form-submit:hover {
+      background: #24453f;
+      transform: translateY(-2px);
+    }
+
+    .form-status {
+      margin-top: var(--spacing-md);
+      padding: 12px 14px;
+      border-radius: var(--radius-md);
+      font-size: 13px;
+      display: none;
+    }
+
+    .form-status.show {
+      display: block;
+    }
+
+    .form-status.success {
+      background: #d4edda;
+      color: #155724;
+      border: 1px solid #c3e6cb;
+    }
+
+    .form-status.error {
+      background: #f8d7da;
+      color: #721c24;
+      border: 1px solid #f5c6cb;
+    }
+
+    .update-form-wrapper {
+      background: rgba(255,255,255,0.95);
+      padding: var(--spacing-md);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-md);
+    }
+
+    .update-form-wrapper h3 {
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--text-primary);
+      margin-bottom: var(--spacing-sm);
+    }
+
+    .update-form-wrapper p {
+      font-size: 13px;
+      color: var(--text-secondary);
+      margin-bottom: var(--spacing-md);
+      line-height: 1.6;
+    }
+
+    @media (max-width: 768px) {
+      .interest-container {
+        grid-template-columns: 1fr;
+      }
+      .interest-header h2 {
+        font-size: 28px;
+      }
+    }
+
+    /* FAQ Section */
+    .faq {
+      padding: var(--spacing-xl) 0;
+      background: var(--bg-secondary);
+    }
+
+    .faq-container {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .accordion {
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+    }
+
+    .accordion-item {
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .accordion-item:last-child {
+      border-bottom: none;
+    }
+
+    .accordion-button {
+      width: 100%;
+      padding: var(--spacing-md);
+      background: var(--bg-primary);
+      border: none;
+      cursor: pointer;
+      text-align: left;
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--text-primary);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      transition: background 0.3s ease;
+      font-family: 'Outfit', sans-serif;
+    }
+
+    .accordion-button:hover {
+      background: #efefeb;
+    }
+
+    .accordion-button.active {
+      background: var(--accent-secondary);
+      color: var(--accent-primary);
+    }
+
+    .accordion-icon {
+      font-size: 18px;
+      transition: transform 0.3s ease;
+    }
+
+    .accordion-button.active .accordion-icon {
+      transform: rotate(180deg);
+    }
+
+    .accordion-content {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.3s ease;
+      background: var(--bg-secondary);
+    }
+
+    .accordion-content.show {
+      max-height: 500px;
+    }
+
+    .accordion-content-inner {
+      padding: var(--spacing-md);
+      font-size: 14px;
+      color: var(--text-secondary);
+      line-height: 1.7;
+    }
+
+    /* Footer */
+    footer {
+      background: #1a1a1a;
+      color: white;
+      padding: var(--spacing-xl) 0 var(--spacing-lg);
+      border-top: 1px solid rgba(255,255,255,0.1);
+    }
+
+    .footer-content {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: var(--spacing-lg);
+      margin-bottom: var(--spacing-lg);
+    }
+
+    .footer-section h3 {
+      font-size: 14px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: var(--spacing-md);
+    }
+
+    .footer-section p {
+      font-size: 13px;
+      color: rgba(255,255,255,0.7);
+      line-height: 1.7;
+      margin-bottom: var(--spacing-sm);
+    }
+
+    .footer-section a {
+      color: rgba(255,255,255,0.7);
+      text-decoration: none;
+      font-size: 13px;
+      transition: color 0.3s ease;
+    }
+
+    .footer-section a:hover {
+      color: white;
+    }
+
+    .social-links {
+      display: flex;
+      gap: var(--spacing-md);
+      margin-top: var(--spacing-md);
+    }
+
+    .social-links a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 36px;
+      height: 36px;
+      background: rgba(255,255,255,0.1);
+      border-radius: 50%;
+      transition: background 0.3s ease;
+    }
+
+    .social-links a:hover {
+      background: var(--accent-primary);
+    }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(255,255,255,0.1);
+      padding-top: var(--spacing-md);
+      text-align: center;
+      font-size: 13px;
+      color: rgba(255,255,255,0.6);
+    }
+
+    /* Animations */
+    @media (prefers-reduced-motion: no-preference) {
+      .product-card, .testimonial-card {
+        animation: fadeInUp 0.6s ease-out forwards;
+        opacity: 0;
+      }
+
+      .product-card:nth-child(1) { animation-delay: 0.1s; }
+      .product-card:nth-child(2) { animation-delay: 0.2s; }
+      .product-card:nth-child(3) { animation-delay: 0.3s; }
+
+      @keyframes fadeInUp {
+        from {
+          opacity: 0;
+          transform: translateY(20px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      * {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<!-- Header -->
+<header>
+  <div class="container">
+    <nav>
+      <a href="#" class="brand">ClearDerm SG</a>
+      <ul class="nav-links">
+        <li><a href="#products">Products</a></li>
+        <li><a href="#trust">Why Us</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#interest" class="cta-nav">Register Interest</a></li>
+      </ul>
+      <button class="nav-toggle">☰</button>
+    </nav>
+  </div>
+</header>
+
+<!-- Hero Section -->
+<section class="hero">
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-text">
+        <h1>Clean Skincare That Works</h1>
+        <p>Dermatologist-tested serums and moisturizers designed for visible results. Transparent ingredients, gentle formulations, and real benefits for Singapore.</p>
+        <div class="hero-buttons">
+          <a href="#interest" class="btn-primary">Register My Interest</a>
+          <a href="#products" class="btn-secondary">Learn More</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <span class="visual-icon">✨</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Products Section -->
+<section class="products" id="products">
+  <div class="container">
+    <div class="section-header">
+      <h2>Our Product Range</h2>
+      <p>Each serum and moisturizer is carefully formulated with clean ingredients and tested for safety and efficacy.</p>
+    </div>
+
+    <div class="product-grid">
+      <!-- Product 1: Vitamin C Serum -->
+      <div class="product-card">
+        <div class="product-image">
+          <img src="https://res.cloudinary.com/wynanqmu/image/upload/v1785078601/byteforce/uploads/gzwsc5emxbllic2meuox.png" alt="Radiance Vitamin C Serum" style="width: 100%; height: 100%; object-fit: cover; object-position: center;">
+        </div>
+        <div class="product-info">
+          <div class="product-category">Serum</div>
+          <h3 class="product-name">Radiance Vitamin C Serum</h3>
+          <p class="product-description">Brightens dull skin and promotes even tone. Suitable for all skin types, especially those targeting visible luminosity.</p>
+          <div>
+            <span class="ingredient-badge">Vitamin C</span>
+            <span class="ingredient-badge">Ferulic Acid</span>
+            <span class="ingredient-badge">Lightweight</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 2: Hydration Serum -->
+      <div class="product-card">
+        <div class="product-image">💧</div>
+        <div class="product-info">
+          <div class="product-category">Serum</div>
+          <h3 class="product-name">Deep Hydration Serum</h3>
+          <p class="product-description">Locks in moisture for plump, dewy skin. Perfect for busy professionals seeking quick, effective hydration.</p>
+          <div>
+            <span class="ingredient-badge">Hyaluronic Acid</span>
+            <span class="ingredient-badge">Niacinamide</span>
+            <span class="ingredient-badge">Fast-Absorbing</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 3: Gentle Moisturizer -->
+      <div class="product-card">
+        <div class="product-image">🌿</div>
+        <div class="product-info">
+          <div class="product-category">Moisturizer</div>
+          <h3 class="product-name">Clean Care Moisturizer</h3>
+          <p class="product-description">A minimalist formula that hydrates without heaviness. Ideal for sensitive or combination skin types.</p>
+          <div>
+            <span class="ingredient-badge">Ceramides</span>
+            <span class="ingredient-badge">Glycerin</span>
+            <span class="ingredient-badge">Minimal Formula</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Trust Section -->
+<section class="trust" id="trust">
+  <div class="container">
+    <div class="trust-content">
+      <div class="trust-visual">🔬</div>
+      <div class="trust-text">
+        <h2>Why Our Community Trusts Us</h2>
+
+        <div class="trust-point">
+          <div class="trust-icon">✓</div>
+          <div class="trust-point-text">
+            <h3>Dermatologist-Tested</h3>
+            <p>Every formula has undergone rigorous dermatological testing to ensure safety and efficacy for Singapore's tropical climate.</p>
+          </div>
+        </div>
+
+        <div class="trust-point">
+          <div class="trust-icon">✓</div>
+          <div class="trust-point-text">
+            <h3>Clean Ingredients</h3>
+            <p>We list every ingredient transparently. No hidden chemicals—just effective, gentle actives you can trust.</p>
+          </div>
+        </div>
+
+        <div class="trust-point">
+          <div class="trust-icon">✓</div>
+          <div class="trust-point-text">
+            <h3>Real Results, Real People</h3>
+            <p>Backed by testimonials from everyday Singaporeans seeing visible improvements in their skin.</p>
+          </div>
+        </div>
+
+        <div class="trust-point">
+          <div class="trust-icon">✓</div>
+          <div class="trust-point-text">
+            <h3>Online Convenience</h3>
+            <p>Shop anytime from home. Fast delivery across Singapore with clear instructions for every product.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Testimonials Section -->
+<section class="testimonials">
+  <div class="container">
+    <div class="section-header">
+      <h2>What Our Customers Say</h2>
+    </div>
+
+    <div class="testimonial-grid">
+      <div class="testimonial-card">
+        <div class="testimonial-rating">★★★★★</div>
+        <p class="testimonial-text">"The Vitamin C serum has made such a difference to my complexion. I love that I can see exactly what's in each product. Clean ingredients and visible results—exactly what I was looking for."</p>
+        <div class="testimonial-author">Sarah M.</div>
+        <div class="testimonial-role">Marketing Professional, 31</div>
+      </div>
+
+      <div class="testimonial-card">
+        <div class="testimonial-rating">★★★★★</div>
+        <p class="testimonial-text">"I wanted a simple, minimal routine that actually works. This brand delivers exactly that. Two products, clear instructions, and my skin feels healthier than ever."</p>
+        <div class="testimonial-author">Mei L.</div>
+        <div class="testimonial-role">Junior Analyst, 28</div>
+      </div>
+
+      <div class="testimonial-card">
+        <div class="testimonial-rating">★★★★★</div>
+        <p class="testimonial-text">"As a busy mum, I need something efficient and reliable. The Deep Hydration Serum fits perfectly into my routine, and I trust the formulation. Highly recommend!"</p>
+        <div class="testimonial-author">Priya G.</div>
+        <div class="testimonial-role">Senior Manager, 38</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Expression of Interest Section -->
+<section class="interest" id="interest">
+  <div class="container">
+    <div class="interest-container">
+      <div class="interest-header">
+        <h2>Register Your Interest</h2>
+        <p>Join our community to receive exclusive product launches, skincare tips tailored to your needs, and special updates. We respect your inbox—no spam, just valuable skincare insights.</p>
+      </div>
+
+      <div>
+        <!-- Main Expression of Interest Form -->
+        <form id="byteforce-registration-form" class="form-wrapper">
+          <div class="form-group">
+            <label for="byteforce-name">Your Name</label>
+            <input
+              type="text"
+              id="byteforce-name"
+              name="name"
+              placeholder="Enter your full name"
+              required
+              autocomplete="name"
+            >
+          </div>
+
+          <div class="form-group">
+            <label for="byteforce-email">Email Address</label>
+            <input
+              type="email"
+              id="byteforce-email"
+              name="email"
+              placeholder="your@email.com"
+              required
+              autocomplete="email"
+            >
+          </div>
+
+          <button type="submit" class="form-submit">Register My Interest</button>
+
+          <div id="byteforce-registration-status" class="form-status"></div>
+        </form>
+
+        <!-- Update Email Form -->
+        <form id="byteforce-update-email-form" class="update-form-wrapper" style="margin-top: var(--spacing-md);">
+          <h3>Update Your Email</h3>
+          <p>Already registered? Update your email address here to receive continued updates.</p>
+
+          <div class="form-group">
+            <label for="byteforce-old-email">Current Email</label>
+            <input
+              type="email"
+              id="byteforce-old-email"
+              name="old_email"
+              placeholder="your.current@email.com"
+              required
+              autocomplete="email"
+            >
+          </div>
+
+          <div class="form-group">
+            <label for="byteforce-new-email">New Email</label>
+            <input
+              type="email"
+              id="byteforce-new-email"
+              name="new_email"
+              placeholder="your.new@email.com"
+              required
+              autocomplete="email"
+            >
+          </div>
+
+          <button type="submit" class="form-submit">Update Email</button>
+
+          <div id="byteforce-update-email-status" class="form-status"></div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ Section -->
+<section class="faq" id="faq">
+  <div class="container">
+    <div class="section-header">
+      <h2>Frequently Asked Questions</h2>
+    </div>
+
+    <div class="faq-container">
+      <div class="accordion">
+        <div class="accordion-item">
+          <button class="accordion-button active" onclick="toggleAccordion(this)">
+            Are these products suitable for sensitive skin?
+            <span class="accordion-icon">▼</span>
+          </button>
+          <div class="accordion-content show">
+            <div class="accordion-content-inner">
+              Yes, all our products are dermatologist-tested and formulated without harsh chemicals. Our Clean Care Moisturizer is especially gentle for sensitive or reactive skin types. If you have specific concerns, we recommend consulting a dermatologist before use.
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <button class="accordion-button" onclick="toggleAccordion(this)">
+            How quickly will I see results?
+            <span class="accordion-icon">▼</span>
+          </button>
+          <div class="accordion-content">
+            <div class="accordion-content-inner">
+              Results vary depending on your skin type and concern. Most customers notice improved hydration within 1-2 weeks of consistent use. For brightening or tone-evening effects, visible changes typically appear within 4-6 weeks. Consistency is key to seeing the best results.
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <button class="accordion-button" onclick="toggleAccordion(this)">
+            What's your delivery process in Singapore?
+            <span class="accordion-icon">▼</span>
+          </button>
+          <div class="accordion-content">
+            <div class="accordion-content-inner">
+              We ship nationwide across Singapore. Once you register your interest, you'll receive detailed information about delivery times, packaging, and handling instructions. Our aim is to get your products to you quickly and safely, with clear guidance on storage in Singapore's humid climate.
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <button class="accordion-button" onclick="toggleAccordion(this)">
+            Can I use both the serum and moisturizer together?
+            <span class="accordion-icon">▼</span>
+          </button>
+          <div class="accordion-content">
+            <div class="accordion-content-inner">
+              Absolutely. Our serums are lightweight and designed to layer beautifully under moisturizer. A typical routine would be: serum (morning or evening) → moisturizer. Detailed instructions come with each product, and we provide simple guides on our website for different skin types.
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <button class="accordion-button" onclick="toggleAccordion(this)">
+            Are there any future subscription or auto-reorder options?
+            <span class="accordion-icon">▼</span>
+          </button>
+          <div class="accordion-content">
+            <div class="accordion-content-inner">
+              We're exploring subscription and auto-reorder options for our community. Register your interest today, and we'll notify you as soon as these options become available. This way, you can enjoy convenient, regular deliveries without needing to reorder manually.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="container">
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3>About Us</h3>
+        <p>ClearDerm SG is an online skincare brand dedicated to delivering clean, dermatologist-tested products to the Singapore community. Transparency, efficacy, and real results drive everything we do.</p>
+      </div>
+
+      <div class="footer-section">
+        <h3>Quick Links</h3>
+        <a href="#products">Products</a><br>
+        <a href="#trust">Why Trust Us</a><br>
+        <a href="#faq">FAQ</a><br>
+        <a href="#interest">Register Interest</a>
+      </div>
+
+      <div class="footer-section">
+        <h3>Connect With Us</h3>
+        <p>Follow our journey for skincare tips, product launches, and community stories.</p>
+        <div class="social-links">
+          <a href="#" title="Instagram" aria-label="Instagram">📷</a>
+          <a href="#" title="Facebook" aria-label="Facebook">f</a>
+          <a href="#" title="TikTok" aria-label="TikTok">♪</a>
+        </div>
+      </div>
+
+      <div class="footer-section">
+        <h3>Contact</h3>
+        <p>📧 hello@cleardermsg.com</p>
+        <p>🏙️ Singapore</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2024 ClearDerm SG. All rights reserved. | Crafted for your skin.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Accordion functionality
+  function toggleAccordion(button) {
+    const content = button.nextElementSibling;
+    const isActive = button.classList.contains('active');
+
+    // Close all other accordion items
+    document.querySelectorAll('.accordion-button').forEach(btn => {
+      if (btn !== button) {
+        btn.classList.remove('active');
+        btn.nextElementSibling.classList.remove('show');
+      }
+    });
+
+    // Toggle current item
+    button.classList.toggle('active');
+    content.classList.toggle('show');
+  }
+
+  // Smooth scroll for navigation links
+  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+      e.preventDefault();
+      const target = document.querySelector(this.getAttribute('href'));
+      if (target) {
+        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    });
+  });
+</script>
+
+
+<!-- byteforce-lead-form-injected -->
+<script>
+(function () {
+  var BYTEFORCE_WEBSITE_ID   = "website-9914";
+  var BYTEFORCE_WEBSITE_NAME = "Online-only skincare brand";
+  var BYTEFORCE_WEBHOOK_URL  = "https://techtravelthink.app.n8n.cloud/webhook/user-register";
+
+  function findField(form, patterns) {
+    var candidates = form.querySelectorAll('input, textarea');
+    for (var i = 0; i < candidates.length; i++) {
+      var el = candidates[i];
+      var haystack = ((el.name || '') + ' ' + (el.id || '') + ' ' + (el.type || '') + ' ' + (el.placeholder || '')).toLowerCase();
+      for (var j = 0; j < patterns.length; j++) {
+        if (haystack.indexOf(patterns[j]) !== -1) return el;
+      }
+    }
+    return null;
+  }
+
+  function showMessage(form, text, isError) {
+    var el = form.querySelector('.byteforce-form-message');
+    if (!el) {
+      el = document.createElement('div');
+      el.className = 'byteforce-form-message';
+      el.style.marginTop = '12px';
+      el.style.fontSize = '14px';
+      el.style.fontFamily = 'inherit';
+      form.appendChild(el);
+    }
+    el.textContent = text;
+    el.style.color = isError ? '#dc2626' : '#059669';
+  }
+
+  function attach(form) {
+    if (form.dataset.byteforceBound === '1') return;
+    form.dataset.byteforceBound = '1';
+
+    // Defence-in-depth against native submission ever navigating anywhere —
+    // a form with no action attribute defaults to submitting to the current
+    // document's URL, which for a srcDoc preview iframe resolves to the
+    // PARENT page's own URL (the dashboard), not a blank page. Belt-and-
+    // braces alongside preventDefault() below and the iframe's sandbox
+    // (which already omits allow-forms — see WebsitePreview.jsx).
+    form.setAttribute('action', '#');
+
+    var submitBtn = form.querySelector('button[type="submit"], input[type="submit"]') || form.querySelector('button');
+    var submitting = false;
+
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      e.stopPropagation();
+      if (submitting) return;
+
+      var emailEl = findField(form, ['email']);
+      var nameEl  = findField(form, ['name']) || form.querySelector('input[type="text"]');
+      var email   = emailEl ? emailEl.value.trim() : '';
+      var name    = nameEl ? nameEl.value.trim() : '';
+
+      if (!email) {
+        showMessage(form, 'Please enter a valid email address.', true);
+        return;
+      }
+
+      submitting = true;
+      var originalText = submitBtn ? submitBtn.textContent : null;
+      if (submitBtn) {
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'Submitting...';
+      }
+
+      fetch(BYTEFORCE_WEBHOOK_URL, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          action:      'register',
+          name:        name,
+          email:       email,
+          websiteId:   BYTEFORCE_WEBSITE_ID,
+          websiteName: BYTEFORCE_WEBSITE_NAME,
+          source:      window.location.origin,
+        }),
+      })
+        .then(function (res) {
+          if (!res.ok) throw new Error('Request failed');
+          return res.json().catch(function () { return {}; });
+        })
+        .then(function () {
+          showMessage(form, "Thanks! We've received your submission.", false);
+          form.reset();
+        })
+        .catch(function () {
+          showMessage(form, 'Something went wrong. Please try again.', true);
+        })
+        .finally(function () {
+          submitting = false;
+          if (submitBtn) {
+            submitBtn.disabled = false;
+            submitBtn.textContent = originalText;
+          }
+        });
+    });
+  }
+
+  function init() {
+    var forms = document.querySelectorAll('form');
+    var bound = 0;
+    for (var i = 0; i < forms.length; i++) {
+      // One malformed form (e.g. an AI-generated quirk) shouldn't stop the
+      // rest from getting bound — each form is independent.
+      try {
+        attach(forms[i]);
+        bound++;
+      } catch (err) {
+        console.error('[byteforce-lead-form] failed to bind form', i, err);
+      }
+    }
+    // Verifiable from the browser console — confirms both that this script
+    // ran at all and how many forms it actually bound, without guessing.
+    window.__byteforceLeadForm = { ready: true, formsFound: forms.length, formsBound: bound };
+    console.log('[byteforce-lead-form] ready — found ' + forms.length + ' form(s), bound ' + bound);
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', init);
+  } else {
+    init();
+  }
+})();
+</script>
+</body>
+</html>
